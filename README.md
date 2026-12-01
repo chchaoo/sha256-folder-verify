@@ -222,4 +222,6 @@ See **[CHANGELOG.md](CHANGELOG.md)**. Only the current implementation is distrib
 
 ## License
 
-[MIT](LICENSE)
+[AGPL-3.0](LICENSE)
+
+Copyright (c) 2026 chchaoo

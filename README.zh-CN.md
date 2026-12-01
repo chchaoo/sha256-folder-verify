@@ -240,4 +240,4 @@ Get-FileHash .\verify.bat -Algorithm SHA256
 
 ## 许可证
 
-[MIT](LICENSE)
+[AGPL-3.0](LICENSE)
